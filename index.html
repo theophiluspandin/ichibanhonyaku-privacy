@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ichiban Honyaku – Privacy Policy</title>
+<style>
+  :root { --bg:#f4eee6; --ink:#1f1a16; --ink2:#5d4c3e; --accent:#9a4a0c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16130f; --ink:#e6ded4; --ink2:#a69c92; --accent:#ffc48a; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-family: Georgia, serif; font-size:30px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:28px 0 6px; color:var(--accent); }
+  a { color:var(--accent); } .muted { color:var(--ink2); }
+</style>
+</head>
+<body>
+<main>
+<h1>Ichiban Honyaku 一番翻訳</h1>
+<p class="muted">Privacy Policy · Last updated 2026-12-10</p>
+
+<h2>What the app does</h2>
+<p>Ichiban Honyaku shows live subtitles, readings (pinyin, zhuyin, furigana, romaji) and translations for Chinese (Taiwan) and Japanese audio played on your phone, and turns what you watched into study material (vocabulary, grammar, flashcards, pronunciation practice).</p>
+
+<h2>Data processed on your phone</h2>
+<ul>
+  <li><b>Audio</b> from other apps (Android AudioPlaybackCapture) or, if you choose “Mic (conversation)” or shadowing, from the microphone. With the offline engines (SenseVoice, Hy-MT2, Qwen, ML Kit) audio and text never leave the phone.</li>
+  <li><b>Session recordings</b> (.mp4 screen video and .m4a audio, if enabled) are saved in Movies/IchibanHonyaku and Music/IchibanHonyaku on your phone.</li>
+  <li><b>Scripts and study data</b> (subtitles, translations, vocabulary, review schedule, scores) are stored in the app’s storage on your phone.</li>
+  <li><b>Usage access</b> (per-app profiles, if you grant it): the app checks which app was in front just before it, to pick that app’s saved language and engine. Nothing is stored except the profiles you save.</li>
+  <li><b>Notification access</b> (song mode, if you grant it): used only to read the title, artist and position of the song playing in your music app. Notification contents are not read.</li>
+  <li><b>API keys</b> you enter (Groq, Gemini, OpenRouter, AudD) are stored only on the phone and sent only to that provider.</li>
+</ul>
+
+<h2>Data sent to third parties (only when you enable it)</h2>
+<ul>
+  <li><b>Groq</b> (online speech recognition, translation, study help): audio segments and subtitle text. <a href="https://groq.com/privacy-policy/">Groq privacy policy</a>.</li>
+  <li><b>Google Gemini</b> (study help, content search): the text you ask about. <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
+  <li><b>OpenRouter</b> (study help): the text you ask about. <a href="https://openrouter.ai/privacy">OpenRouter privacy</a>.</li>
+  <li><b>AudD</b> (song recognition, when you tap ♪): a few seconds of audio. <a href="https://audd.io/privacy/">AudD privacy</a>.</li>
+  <li><b>LRCLIB</b> (song mode): the song title, artist and length, to fetch time-synced lyrics. <a href="https://lrclib.net">lrclib.net</a>.</li>
+  <li><b>Google Drive</b> (backup, when you sign in): scripts, vocabulary and recordings are uploaded to a folder “Ichiban Honyaku” in <i>your own</i> Drive. The app uses the <code>drive.file</code> scope, so it can only see files it created itself.</li>
+  <li>Model and data downloads (speech, translation and stroke-order models; word lists) come from Hugging Face, GitHub, npm and Google and contain no personal data.</li>
+</ul>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>No account with us, no server of ours, no analytics, no advertising, no tracking.</li>
+  <li>We do not sell or share your data. The developer cannot see your audio, text or Drive files.</li>
+</ul>
+
+<h2>Your choices</h2>
+<ul>
+  <li>Use the offline engines to keep everything on the phone; turn recording off in Settings.</li>
+  <li>Delete recordings in your files app, delete study data by clearing the app’s storage, and remove the Drive folder in Google Drive. Revoke Drive access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:theopandin@gmail.com">theopandin@gmail.com</a></p>
+</main>
+</body>
+</html>
